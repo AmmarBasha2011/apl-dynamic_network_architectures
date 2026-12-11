@@ -1,0 +1,20 @@
+{
+  "name": "dynamic_network_architectures",
+  "package": "dynamic_network_architectures",
+  "version": "1.0.0",
+  "title": "مكتبة dynamic_network_architectures للغة APL",
+  "description": "مكتبة dynamic_network_architectures للغة APL. كلمات عربية للغة APL تلف حزمة dynamic_network_architectures.",
+  "entry": "dynamic_network_architectures_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dynamic_network_architectures"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dynamic_network_architectures"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dynamic_network_architectures"
+}
