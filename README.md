@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة dynamic_network_architectures للغة APL
 
 مكتبة dynamic_network_architectures للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dynamic_network_architectures`.
